@@ -172,6 +172,7 @@ var I18N = (function () {
       'lang.fr': 'Français',
       'lang.es': 'Español',
       'lang.ja': '日本語',
+      'lang.ko': '한국어',
 
       // Missing value fallbacks
       'value.unknown': 'Unknown',
@@ -351,6 +352,7 @@ var I18N = (function () {
       'lang.fr': 'Français',
       'lang.es': 'Español',
       'lang.ja': '日本語',
+      'lang.ko': '한국어',
 
       // Missing value fallbacks
       'value.unknown': '未知',
@@ -533,6 +535,7 @@ var I18N = (function () {
       'lang.fr': 'Français',
       'lang.es': 'Español',
       'lang.ja': '日本語',
+      'lang.ko': '한국어',
 
       // Missing value fallbacks
       'value.unknown': 'Unbekannt',
@@ -703,6 +706,7 @@ var I18N = (function () {
       'lang.fr': 'Français',
       'lang.es': 'Español',
       'lang.ja': '日本語',
+      'lang.ko': '한국어',
 
       'value.unknown': 'Sconosciuto',
       'value.unknown.filament': 'Filamento sconosciuto',
@@ -870,6 +874,7 @@ var I18N = (function () {
       'lang.fr': 'Français',
       'lang.es': 'Español',
       'lang.ja': '日本語',
+      'lang.ko': '한국어',
 
       'value.unknown': 'Inconnu',
       'value.unknown.filament': 'Filament inconnu',
@@ -1049,6 +1054,7 @@ var I18N = (function () {
       'lang.fr': 'Français',
       'lang.es': 'Español',
       'lang.ja': '日本語',
+      'lang.ko': '한국어',
 
       // Missing value fallbacks
       'value.unknown': 'Desconocido',
@@ -1228,6 +1234,7 @@ var I18N = (function () {
       'lang.fr': 'Français',
       'lang.es': 'Español',
       'lang.ja': '日本語',
+      'lang.ko': '한국어',
 
       // Missing value fallbacks
       'value.unknown': '不明',
@@ -1237,6 +1244,186 @@ var I18N = (function () {
       // Download button titles
       'title.download.json': 'プリセットファイルをダウンロード',
       'title.download.bundle': 'BambuStudioバンドルとしてダウンロード',
+
+      // Filename defaults
+      'filename.preset': 'preset.json',
+      'filename.bundle': 'polymaker-bundle.bbsflmt'
+    },
+
+    ko: {
+      // Hero
+      'hero.logo.alt': 'Polymaker',
+      'hero.title': '필라멘트 프리셋',
+      'hero.desc': '슬라이서를 선택하여 Bambu Studio, OrcaSlicer, ElegooSlicer, PrusaSlicer용 Polymaker 인쇄 프로필과 필라멘트 프리셋을 보고 다운로드하세요',
+      'hero.howto': '사용 방법',
+      'product.htPlaPro.title': 'Polymaker™ HT-PLA Pro 소개',
+      'product.htPlaPro.tagline': '내열성. 내충격성. 여전히 PLA.',
+      'product.htPlaPro.cta': '자세히 보기',
+
+      // LayerHub banner
+      'banner.title': '공식 프리셋 + 전 세계 크리에이터',
+      'banner.title.line2': '모두 LayerHub에서',
+      'banner.subtitle': '원하는 필라멘트 프리셋을 찾지 못하셨나요?<br>LayerHub는 공식 추천 프리셋과 전 세계 크리에이터가 공유한 프리셋을 발견하고, 직접 공유할 수도 있는 커뮤니티 플랫폼입니다.',
+      'banner.submit': '지금 살펴보기',
+
+      // Filters
+      'filter.slicer.label': '슬라이서 선택',
+      'filter.slicer.placeholder': '슬라이서 선택',
+      'filter.slicer.notice': '각 프리셋은 소재, 프린터 모델, 슬라이서의 특정 조합에 맞춰 조정되어 있습니다. 사용 중인 슬라이서용 프리셋이 없고 다른 슬라이서용 프리셋이 있는 경우 수동으로 조정할 수 있습니다.',
+      'filter.slicer.guide': '변환 가이드 열기',
+      'filter.series.label': '시리즈',
+      'filter.brand.label': '프린터 브랜드',
+      'filter.model.label': '프린터 모델',
+      'filter.all': '전체',
+      'filter.all.series': '모든 시리즈',
+      'filter.all.brands': '모든 브랜드',
+      'filter.all.models': '모든 모델',
+      'filter.strict': '엄격 모드: 이 프린터 전용으로 만든 프리셋만 표시',
+
+      // List / table
+      'list.title': '프리셋',
+      'list.loading': '불러오는 중\u2026',
+      'list.count': '{m}가지 소재에 {n}개의 프리셋이 있습니다.',
+      'list.failed': '불러오지 못했습니다: {msg}',
+      'table.material': '소재',
+      'table.brand': '프린터 브랜드',
+      'table.printer': '프린터',
+      'table.compatible': '호환 프린터',
+      'table.modified': '최종 수정일',
+      'table.action': '다운로드',
+
+      // Buttons
+      'btn.download.selected': '선택 항목 다운로드',
+      'btn.download.selected.loading': '불러오는 중...',
+      'btn.download.bundle': '번들 다운로드 (.bbsflmt)',
+      'btn.download.bundle.loading': '불러오는 중...',
+
+      // Folder row
+      'folder.presets': '{n}개 프리셋',
+      'folder.expand': '클릭하여 펼치기',
+
+      // Alerts / errors
+      'alert.no.bambu': '다운로드할 수 있는 BambuStudio 프리셋이 없습니다. 슬라이서로 BambuStudio가 선택되어 있는지 확인하세요.',
+      'alert.no.presets': '제공된 프리셋이 없습니다',
+      'alert.load.failed': '프리셋 데이터를 불러오지 못했습니다. 연결을 확인한 후 다시 시도하세요.',
+      'alert.error.loading': '프리셋을 불러오는 중 오류가 발생했습니다: {msg}',
+      'alert.invalid.url': '프리셋 URL이 올바르지 않습니다',
+      'alert.error.preset': '프리셋을 불러오는 중 오류가 발생했습니다: {msg}. 다시 시도하세요.',
+      'alert.error.download': '프리셋을 다운로드하는 중 오류가 발생했습니다: {msg}',
+
+      // Duplicate modal
+      'dup.title': '\u26a0\ufe0f 중복 파일이 감지되었습니다',
+      'dup.intro': '여러 프리셋이 같은 파일 이름을 생성하고 있습니다. 중복마다 유지할 프리셋을 선택하세요:',
+      'dup.for.printer': '프린터: {name}',
+      'dup.use.profile': '{name} 프로필 사용',
+      'dup.compatible': '호환: {list}',
+      'dup.cancel': '취소',
+      'dup.confirm': '내보내기 확인',
+
+      // BambuStudio Restart Warning Modal
+      'modal.restart.title': '\u26a0\ufe0f BambuStudio를 다시 시작해야 합니다',
+      'modal.restart.message': '<strong>중요:</strong> BambuStudio에 프리셋을 가져온 뒤에는 슬라이싱과 인쇄를 시작하기 전에 <strong>슬라이서를 반드시 다시 시작</strong>해야 합니다. 다시 시작하지 않으면 잘못된 설정이 적용될 수 있습니다.',
+      'modal.restart.link': 'GitHub 이슈 #10583 보기 \u2192',
+      'modal.restart.cancel': '취소',
+      'modal.restart.confirm': '다운로드 계속',
+      'modal.missingvariant.title': '⚠️ 일부 노즐 옵션에는 프리셋이 없습니다',
+      'modal.missingvariant.intro': '선택한 프리셋에는 이 프린터의 모든 노즐/익스트루더 옵션이 포함되어 있지 않습니다. 다음 변형에 대한 프리셋은 만들지 않았습니다:',
+      'modal.missingvariant.note': '다운로드는 계속할 수 있지만, 해당 노즐 옵션에는 조정된 값이 없습니다.',
+      'modal.missingvariant.ack': '다운로드 계속',
+
+      'modal.convert.title': 'Bambu Studio 프리셋을 Orca Slicer로 가져오는 방법',
+      'modal.convert.warning': '경고: Polymaker는 수동 프리셋 변환을 공식적으로 지원하지 않습니다. 변환 과정에서 설정이 삭제되거나 잘못된 값이 지정되거나 다른 매개변수 오류가 발생할 수 있습니다. 이러한 오류는 예측할 수 없는 인쇄 결과로 이어질 수 있습니다. 변환된 프리셋을 사용하기 전에 가져온 모든 매개변수를 확인하고 테스트 인쇄를 진행하세요.',
+      'modal.convert.intro': '이 가이드는 Bambu Studio 또는 다른 프린터 브랜드의 슬라이서에서 인쇄 프로필을 Orca Slicer로 가져오는 방법을 설명합니다.',
+      'modal.convert.steps': [
+        '<h3 class="conversion-step-title">프린터와 필라멘트 선택</h3><p>Bambu Studio에서 내보낼 <b>프린터</b>와 <b>필라멘트</b>가 올바르게 선택되어 있고, 내보내려는 매개변수 설정이 적용되어 있는지 먼저 확인하세요.</p><img class="conversion-step-image" src="assets/conversion-guide/en-step-1.png" alt="Bambu Studio에서 프린터와 필라멘트 선택" width="1915" height="1021" loading="lazy" decoding="async">',
+        '<h3 class="conversion-step-title">프로젝트를 3MF 파일로 저장</h3><p>설정이 끝나면 파일 메뉴에서 <b>프로젝트를 다른 이름으로 저장</b>을 선택하여 현재 프로젝트를 <code>.3mf</code> 파일로 저장하세요.</p><img class="conversion-step-image" src="assets/conversion-guide/en-step-2.png" alt="Bambu Studio의 프로젝트를 다른 이름으로 저장 명령" width="1919" height="1011" loading="lazy" decoding="async">',
+        '<h3 class="conversion-step-title">Orca Slicer에서 프로젝트 열기</h3><p>Orca Slicer를 열고 파일 메뉴에서 <b>프로젝트 열기</b>를 클릭하거나, 저장한 <code>.3mf</code> 파일을 Orca Slicer 창으로 끌어다 놓으세요.</p><img class="conversion-step-image" src="assets/conversion-guide/en-step-3.png" alt="Orca Slicer의 프로젝트 열기 명령" width="1911" height="1015" loading="lazy" decoding="async">',
+        '<h3 class="conversion-step-title">가져오기 오류 확인</h3><p>Orca Slicer가 파일을 여는 동안 지원되지 않는 매개변수에 대한 오류를 표시할 수 있습니다. 각 메시지를 확인한 뒤 확인하거나 닫고 계속하세요.</p><img class="conversion-step-image" src="assets/conversion-guide/en-step-4.png" alt="Orca Slicer의 지원되지 않는 매개변수 메시지" width="1918" height="1005" loading="lazy" decoding="async">',
+        '<h3 class="conversion-step-title">필라멘트 편집</h3><p>프로젝트가 로드되면 왼쪽 패널에서 가져온 필라멘트와 프로세스 설정을 찾으세요. 필라멘트 옆의 <b>편집</b> 버튼을 클릭하고 매개변수를 확인한 다음 <b>저장</b> 아이콘을 클릭하세요.</p><img class="conversion-step-image" src="assets/conversion-guide/en-step-5.png" alt="Orca Slicer에서 필라멘트 설정 편집" width="1917" height="1020" loading="lazy" decoding="async">',
+        '<h3 class="conversion-step-title">사용자 프리셋으로 저장</h3><p>저장 대화상자에서 <b>사용자 프리셋</b>을 선택한 뒤 저장을 확인하세요. Orca Slicer가 이 구성을 사용자 지정 프리셋으로 저장합니다.</p><img class="conversion-step-image" src="assets/conversion-guide/en-step-6.png" alt="Orca Slicer의 사용자 프리셋으로 저장 옵션" width="1919" height="1017" loading="lazy" decoding="async">',
+        '<h3 class="conversion-step-title">설정 정확성 확인</h3><p>레이어 높이, 익스트루더 온도, 베드 온도, 속도를 포함해 가져온 프로세스와 필라멘트 매개변수를 확인하세요. 인쇄하기 전에 원래 Bambu Studio 설정과 비교하세요.</p><img class="conversion-step-image" src="assets/conversion-guide/en-step-7.png" alt="Orca Slicer로 가져온 프리셋 매개변수" width="1915" height="1015" loading="lazy" decoding="async">'
+      ],
+      'modal.convert.complete': '사용자 지정 프리셋을 저장하면 Orca Slicer 프리셋 메뉴에서 바로 선택할 수 있습니다.',
+
+      // Install modal
+      'modal.install.title': '\ud83d\udce6 수동 설치',
+      'modal.bambu.title': 'Bambu Studio',
+      'modal.bambu.method1.title': '방법 1: 번들 방식(권장)',
+      'modal.bambu.method1.steps': [
+        '<a href="https://presets.polymaker.com" target="_blank" rel="noopener noreferrer">다운로드 페이지</a>에서 프리셋 <strong>.bbsflmt</strong> 파일(또는 번들 ZIP)을 다운로드하세요.',
+        'ZIP 파일인 경우 압축을 풀어 .bbsflmt 파일을 추출하세요.',
+        'Bambu Studio를 여세요.',
+        '<strong>파일</strong> \u2192 <strong>가져오기</strong> \u2192 <strong>프리셋 가져오기...</strong>로 이동하세요.',
+        '<strong>.bbsflmt</strong> 파일을 선택하세요.',
+        '프로젝트 소모품 목록에서 소재를 클릭하고 가져온 사용자 지정 프리셋을 선택하면 프리셋 목록에 표시됩니다.'
+      ],
+      'modal.bambu.method1.note': '<strong>참고:</strong> .bbsflmt 번들은 BambuStudio에서만 사용할 수 있습니다. BambuStudio 프리셋을 선택하면 번들 다운로드 버튼이 나타납니다.',
+      'modal.bambu.method2.title': '방법 2: 개별 파일 방식',
+      'modal.bambu.method2.steps': [
+        '<a href="https://presets.polymaker.com" target="_blank" rel="noopener noreferrer">다운로드 페이지</a>에서 프리셋 JSON 파일(또는 단일 파일 ZIP)을 다운로드하세요.',
+        'Bambu Studio를 여세요.',
+        '<strong>파일</strong> \u2192 <strong>가져오기</strong> \u2192 <strong>프리셋 가져오기...</strong>로 이동하세요.',
+        'JSON 또는 ZIP 파일을 선택하세요.',
+        '프로젝트 소모품 목록에서 소재를 클릭하고 가져온 사용자 지정 프리셋을 선택하면 프리셋 목록에 표시됩니다.'
+      ],
+      'modal.orca.title': 'OrcaSlicer / ElegooSlicer',
+      'modal.orca.steps': [
+        '<a href="https://presets.polymaker.com" target="_blank" rel="noopener noreferrer">다운로드 페이지</a>에서 프리셋을 <strong>JSON</strong> 또는 <strong>단일 파일 ZIP</strong>으로 다운로드하세요.',
+        'OrcaSlicer 또는 ElegooSlicer를 여세요.',
+        '<strong>파일</strong> \u2192 <strong>가져오기</strong>로 이동하세요:<ul><li><strong>JSON</strong> 파일: <strong>설정 가져오기...</strong>(OrcaSlicer) 또는 <strong>프리셋 가져오기...</strong>(ElegooSlicer)를 선택한 다음 JSON 파일을 선택하세요.</li><li><strong>ZIP</strong> 파일: <strong>ZIP 아카이브 가져오기...</strong>(또는 ElegooSlicer의 "ZIP 아카이브 가져오기\u2026" 등 동일한 항목)를 선택한 다음 ZIP 파일을 선택하세요(압축을 풀 필요 없음).</li></ul>',
+        '프리셋이 프리셋 목록에 표시됩니다.'
+      ],
+      'modal.prusa.title': 'PrusaSlicer',
+      'modal.prusa.steps': [
+        '<a href="https://presets.polymaker.com" target="_blank" rel="noopener noreferrer">다운로드 페이지</a>에서 프리셋을 <strong>INI</strong> 파일로 다운로드하세요.',
+        'PrusaSlicer를 여세요.',
+        '<strong>파일</strong> \u2192 <strong>가져오기</strong> \u2192 <strong>구성 가져오기...</strong>로 이동한 다음 INI 파일을 선택하세요.',
+        '필라멘트 프리셋이 프리셋 목록에 표시됩니다.'
+      ],
+
+      // Known Issues
+      'issues.title': '알려진 문제',
+      'issues.resolved.title': '해결된 문제',
+      'issues.import.title': 'BambuStudio 프리셋 가져오기 불일치 - 수정됨',
+      'issues.import.issue': '<strong>문제:</strong> BambuStudio는 프린터 프리셋의 전체 이름(예: "Bambu Lab X1 Carbon 0.4 nozzle")이 필라멘트 프리셋의 <code>name</code> 필드에 포함되어 있는지 확인해 프린터와 연결합니다. Polymaker 원본 파일은 <code>@BBL X1</code> 약어를 사용하므로 부분 문자열 확인에 실패하고, 가져온 필라멘트를 지정해도 AMS 슬롯의 온도/유형이 채워지지 않습니다.',
+      'issues.import.solution': '<strong>해결 방법:</strong> 이제 이 웹사이트는 BambuStudio 다운로드를 프린터별 파일로 자동 분할하고, <code>name</code> 필드에 프린터 프리셋의 전체 이름이 들어가도록 다시 작성합니다. GitHub의 원본 JSON 파일을 직접 복사하지 말고, 이 페이지의 <strong>JSON</strong> 또는 <strong>.bbsflmt</strong> 버튼으로 프리셋을 다운로드하세요.',
+      'issues.import.link': 'GitHub 이슈 #14 보기 \u2192',
+      'issues.p2s.title': 'P2S 과열 문제 - 임시 수정 적용됨',
+      'issues.p2s.issue': '<strong>문제:</strong> P2S 프린터는 시작 G-code 문제로 인해 유리 전이 온도가 50\u00b0C를 넘는 소재를 인쇄할 때 과열될 수 있습니다.',
+      'issues.p2s.solution': '<strong>해결 방법:</strong> 유리 전이 온도가 50\u00b0C를 넘는 P2S 프리셋에 냉각 G-code 명령을 추가하는 임시 수정을 적용했습니다. Bambu Lab이 이 문제를 수정할 때까지의 임시 해결 방법입니다.',
+      'issues.p2s.link': 'BambuStudio 이슈 #8801 보기 \u2192',
+      'issues.p2s.credits': '이 문제를 찾아 주신 alexbreinig님과 capsel22님께 감사드립니다.',
+      'issues.restart.title': '가져온 뒤 BambuStudio를 다시 시작해야 함',
+      'issues.restart.issue': '<strong>문제:</strong> BambuStudio는 애플리케이션을 다시 시작할 때까지 새로 가져온 필라멘트 프리셋을 올바르게 적용하지 않을 수 있습니다. 다시 시작하지 않고 슬라이싱하거나 인쇄하면 온도, 유량 또는 기타 필라멘트 설정에 잘못된 값이 사용될 수 있습니다.',
+      'issues.restart.solution': '<strong>해결 방법:</strong> Polymaker 프리셋을 가져온 뒤에는 슬라이싱이나 인쇄를 시작하기 전에 항상 BambuStudio를 다시 시작하세요. 이 페이지에서 BambuStudio 프리셋을 다운로드할 때도 경고 팝업이 안내합니다.',
+      'issues.restart.link': 'BambuStudio 이슈 #10583 보기 \u2192',
+      'issues.aux.title': '일부 노즐/익스트루더 옵션용 프리셋이 없음',
+      'issues.aux.issue': '<strong>문제:</strong> 익스트루더/노즐 옵션이 둘 이상인 Bambu Lab 프린터(멀티 노즐 X2D와 H2 시리즈 등)는 하나의 필라멘트 프리셋 안에 각 옵션(<code>Direct Drive Standard</code>, <code>Direct Drive High Flow</code>, <code>Bowden Standard</code>, <code>Bowden High Flow</code>)의 값을 따로 저장합니다. 일부 소재는 주요 옵션(보통 <code>Direct Drive Standard</code>)만 조정했기 때문에 보조(Bowden) 노즐을 포함한 나머지 노즐 옵션은 비어 있으며 조정된 값이 없습니다.',
+
+      // Footer
+      'footer.links': '링크',
+      'footer.social': '소셜 계정',
+      'footer.readme': '자세한 내용은',
+      'footer.readme.link': 'README를 참조하세요',
+
+      // Language switcher
+      'lang.en': 'English',
+      'lang.zh': '中文',
+      'lang.de': 'Deutsch',
+      'lang.it': 'Italiano',
+      'lang.fr': 'Français',
+      'lang.es': 'Español',
+      'lang.ja': '日本語',
+      'lang.ko': '한국어',
+
+      // Missing value fallbacks
+      'value.unknown': '알 수 없음',
+      'value.unknown.filament': '알 수 없는 필라멘트',
+      'value.none': '-',
+
+      // Download button titles
+      'title.download.json': '프리셋 파일 다운로드',
+      'title.download.bundle': 'BambuStudio 번들로 다운로드',
 
       // Filename defaults
       'filename.preset': 'preset.json',
