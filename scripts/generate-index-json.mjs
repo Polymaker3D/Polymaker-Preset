@@ -71,6 +71,7 @@ const MACHINE_NAME_MAP = {
     'Bambu Lab H2C 0.4 nozzle': { brand: 'BBL', model: 'H2C' },
     'Bambu Lab H2D 0.4 nozzle': { brand: 'BBL', model: 'H2D' },
     'Bambu Lab H2S 0.4 nozzle': { brand: 'BBL', model: 'H2S' },
+    'Bambu Lab H3C 0.4 nozzle': { brand: 'BBL', model: 'H3C' },
     'Bambu Lab P1P 0.4 nozzle': { brand: 'BBL', model: 'P1P' },
     'Bambu Lab P1S 0.4 nozzle': { brand: 'BBL', model: 'P1S' },
     'Bambu Lab P2S 0.4 nozzle': { brand: 'BBL', model: 'P2S' },
