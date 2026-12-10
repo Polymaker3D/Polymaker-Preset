@@ -2,12 +2,8 @@
     "from": "User",
     "name": "Polymaker G-Flex PETG @BBL H2S",
     "type": "filament",
-    "include": [
-        "fdm_filament_template_direct_dual"
-    ],
     "version": "2.7.0.9",
-    "inherits": "Generic PETG @BBL H2S",
-    "setting_id": "GFSG99_07",
+    "inherits": "",
     "filament_id": "PMPE20",
     "hole_coef_1": [
         "0"
@@ -34,7 +30,6 @@
         "nil",
         "1"
     ],
-    "instantiation": "true",
     "counter_coef_1": [
         "0"
     ],
@@ -50,6 +45,7 @@
     "eng_plate_temp": [
         "70"
     ],
+    "filament_notes": "",
     "filament_z_hop": [
         "nil",
         "nil"
@@ -78,6 +74,10 @@
     "filament_soluble": [
         "0"
     ],
+    "pressure_advance": [
+        "0.02"
+    ],
+    "compatible_prints": [],
     "counter_limit_max": [
         "0.15"
     ],
@@ -90,6 +90,10 @@
     "impact_strength_z": [
         "10.6"
     ],
+    "ironing_fan_speed": [
+        "-1"
+    ],
+    "pm_method_version": "v1",
     "filament_end_gcode": [
         "; filament end gcode \n"
     ],
@@ -105,6 +109,9 @@
     ],
     "overhang_fan_speed": [
         "100"
+    ],
+    "pre_start_fan_time": [
+        "2"
     ],
     "compatible_printers": [
         "Bambu Lab H2S 0.4 nozzle"
@@ -156,7 +163,6 @@
         "25",
         "25"
     ],
-    "filament_contact_safe": "1",
     "filament_prime_volume": [
         "50"
     ],
@@ -175,7 +181,6 @@
     "filament_change_length": [
         "4"
     ],
-    "filament_emission_safe": "1",
     "filament_wipe_distance": [
         "1",
         "1"
@@ -184,6 +189,19 @@
         "10%"
     ],
     "activate_air_filtration": [
+        "0"
+    ],
+    "default_filament_colour": [
+        ""
+    ],
+    "enable_pressure_advance": [
+        "0"
+    ],
+    "first_x_layer_fan_speed": [
+        "0"
+    ],
+    "filament_flush_temp_fast": [
+        "0",
         "0"
     ],
     "filament_prime_volume_nc": [
@@ -199,11 +217,13 @@
     "circle_compensation_speed": [
         "200"
     ],
+    "filament_change_length_nc": [
+        "10"
+    ],
     "filament_extruder_variant": [
         "Direct Drive Standard",
         "Direct Drive High Flow"
     ],
-    "filament_ingredients_safe": "1",
     "filament_metal_stickiness": [
         "High"
     ],
@@ -228,6 +248,7 @@
     "reduce_fan_stop_start_freq": [
         "1"
     ],
+    "compatible_prints_condition": "",
     "filament_deretraction_speed": [
         "nil",
         "nil"
@@ -277,6 +298,9 @@
         "nil",
         "nil"
     ],
+    "first_x_layer_part_fan_speed": [
+        "0"
+    ],
     "hot_plate_temp_initial_layer": [
         "70"
     ],
@@ -287,6 +311,7 @@
         "0",
         "0"
     ],
+    "compatible_printers_condition": "",
     "cool_plate_temp_initial_layer": [
         "0"
     ],
@@ -430,6 +455,9 @@
     ],
     "filament_dev_drying_cooling_temperature": [
         "55"
+    ],
+    "overhang_threshold_participating_cooling": [
+        "95%"
     ],
     "filament_dev_drying_softening_temperature": [
         "60"
