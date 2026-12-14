@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updatedAt": "2026-11-02T09:32:02.539Z",
+  "updatedAt": "2026-12-10T07:26:36.239Z",
   "materials": [
     "Fiberon ASA-CF08",
     "Fiberon PA12-CF10",
@@ -92,6 +92,7 @@
     "H2C",
     "H2D",
     "H2S",
+    "H3C",
     "I7",
     "K2Pro",
     "Kobra S1",
@@ -13784,7 +13785,7 @@
       "slicer": "OrcaSlicer",
       "path": "preset/Polymaker G-Flex PETG/Anycubic/Kobra S1/OrcaSlicer/Polymaker G-Flex PETG @Anycubic Kobra S1.json",
       "filename": "Polymaker G-Flex PETG @Anycubic Kobra S1.json",
-      "updatedAt": "2026-11-02T16:58:21+08:00",
+      "updatedAt": "2026-12-10T15:00:20+08:00",
       "compatiblePrinters": [
         {
           "brand": "Anycubic",
@@ -13800,7 +13801,7 @@
       "slicer": "BambuStudio",
       "path": "preset/Polymaker G-Flex PETG/BBL/A1/BambuStudio/Polymaker G-Flex PETG @BBL A1.json",
       "filename": "Polymaker G-Flex PETG @BBL A1.json",
-      "updatedAt": "2026-11-02T16:58:21+08:00",
+      "updatedAt": "2026-12-10T15:00:20+08:00",
       "compatiblePrinters": [
         {
           "brand": "BBL",
@@ -13821,7 +13822,7 @@
       "slicer": "BambuStudio",
       "path": "preset/Polymaker G-Flex PETG/BBL/A2L/BambuStudio/Polymaker G-Flex PETG @BBL A2L.json",
       "filename": "Polymaker G-Flex PETG @BBL A2L.json",
-      "updatedAt": "2026-10-16T09:37:30+08:00",
+      "updatedAt": "2026-12-10T15:00:20+08:00",
       "compatiblePrinters": [
         {
           "brand": "BBL",
@@ -13833,11 +13834,27 @@
     {
       "material": "Polymaker G-Flex PETG",
       "brand": "BBL",
+      "model": "H2D",
+      "slicer": "BambuStudio",
+      "path": "preset/Polymaker G-Flex PETG/BBL/H2D/BambuStudio/Polymaker G-Flex PETG @BBL H2D.json",
+      "filename": "Polymaker G-Flex PETG @BBL H2D.json",
+      "updatedAt": "2026-12-10T15:00:20+08:00",
+      "compatiblePrinters": [
+        {
+          "brand": "BBL",
+          "model": "H2D",
+          "fullName": "Bambu Lab H2D 0.4 nozzle"
+        }
+      ]
+    },
+    {
+      "material": "Polymaker G-Flex PETG",
+      "brand": "BBL",
       "model": "H2S",
       "slicer": "BambuStudio",
       "path": "preset/Polymaker G-Flex PETG/BBL/H2S/BambuStudio/Polymaker G-Flex PETG @BBL H2S.json",
       "filename": "Polymaker G-Flex PETG @BBL H2S.json",
-      "updatedAt": "2026-11-02T16:58:21+08:00",
+      "updatedAt": "2026-12-10T15:00:20+08:00",
       "compatiblePrinters": [
         {
           "brand": "BBL",
@@ -13853,7 +13870,7 @@
       "slicer": "BambuStudio",
       "path": "preset/Polymaker G-Flex PETG/BBL/P1S/BambuStudio/Polymaker G-Flex PETG @BBL P1S.json",
       "filename": "Polymaker G-Flex PETG @BBL P1S.json",
-      "updatedAt": "2026-10-16T09:37:30+08:00",
+      "updatedAt": "2026-12-10T15:00:20+08:00",
       "compatiblePrinters": [
         {
           "brand": "BBL",
@@ -13880,11 +13897,27 @@
     {
       "material": "Polymaker G-Flex PETG",
       "brand": "BBL",
+      "model": "P2S",
+      "slicer": "BambuStudio",
+      "path": "preset/Polymaker G-Flex PETG/BBL/P2S/BambuStudio/Polymaker G-Flex PETG @BBL P2S.json",
+      "filename": "Polymaker G-Flex PETG @BBL P2S.json",
+      "updatedAt": "2026-12-10T15:00:20+08:00",
+      "compatiblePrinters": [
+        {
+          "brand": "BBL",
+          "model": "P2S",
+          "fullName": "Bambu Lab P2S 0.4 nozzle"
+        }
+      ]
+    },
+    {
+      "material": "Polymaker G-Flex PETG",
+      "brand": "BBL",
       "model": "X2D",
       "slicer": "BambuStudio",
       "path": "preset/Polymaker G-Flex PETG/BBL/X2D/BambuStudio/Polymaker G-Flex PETG @BBL X2D.json",
       "filename": "Polymaker G-Flex PETG @BBL X2D.json",
-      "updatedAt": "2026-11-02T16:58:21+08:00",
+      "updatedAt": "2026-12-10T15:00:20+08:00",
       "compatiblePrinters": [
         {
           "brand": "BBL",
@@ -13895,12 +13928,28 @@
     },
     {
       "material": "Polymaker G-Flex PETG",
+      "brand": "Creality",
+      "model": "K2Pro",
+      "slicer": "CrealityPrint",
+      "path": "preset/Polymaker G-Flex PETG/Creality/K2Pro/CrealityPrint/Polymaker G-Flex PETG @Creality K2Pro.json",
+      "filename": "Polymaker G-Flex PETG @Creality K2Pro.json",
+      "updatedAt": "2026-12-10T15:00:20+08:00",
+      "compatiblePrinters": [
+        {
+          "brand": "CreealityPrint",
+          "model": "K2Pro",
+          "fullName": "Creality K2 Pro 0.4 nozzle"
+        }
+      ]
+    },
+    {
+      "material": "Polymaker G-Flex PETG",
       "brand": "Elegoo",
       "model": "CC2",
       "slicer": "ElegooSlicer",
       "path": "preset/Polymaker G-Flex PETG/Elegoo/CC2/ElegooSlicer/Polymaker G-Flex PETG @Elegoo CC2.json",
       "filename": "Polymaker G-Flex PETG @Elegoo CC2.json",
-      "updatedAt": "2026-11-02T16:58:21+08:00",
+      "updatedAt": "2026-12-10T15:00:20+08:00",
       "compatiblePrinters": [
         {
           "brand": "Elegoo",
@@ -13916,7 +13965,7 @@
       "slicer": "OrcaSlicer",
       "path": "preset/Polymaker G-Flex PETG/Snapmaker/U1/OrcaSlicer/Polymaker G-Flex PETG @Snapmaker U1.json",
       "filename": "Polymaker G-Flex PETG @Snapmaker U1.json",
-      "updatedAt": "2026-10-16T09:37:30+08:00",
+      "updatedAt": "2026-12-10T15:00:20+08:00",
       "compatiblePrinters": [
         {
           "brand": "Snapmaker",
@@ -14334,7 +14383,7 @@
       "slicer": "OrcaSlicer",
       "path": "preset/Polymaker HT-PLA Pro/Snapmaker/U1/OrcaSlicer/Polymaker HT-PLA Pro @Snapmaker U1.json",
       "filename": "Polymaker HT-PLA Pro @Snapmaker U1.json",
-      "updatedAt": "2026-08-14T15:28:59+08:00",
+      "updatedAt": "2026-11-12T10:10:01-08:00",
       "compatiblePrinters": [
         {
           "brand": "Snapmaker",
@@ -15711,7 +15760,7 @@
       "slicer": "BambuStudio",
       "path": "preset/Polymaker TPU95 Matte/BBL/A1/BambuStudio/Polymaker TPU95 Matte @BBL A1.json",
       "filename": "Polymaker TPU95 Matte @BBL A1.json",
-      "updatedAt": "2026-10-13T17:17:31+08:00",
+      "updatedAt": "2026-12-10T15:00:20+08:00",
       "compatiblePrinters": [
         {
           "brand": "BBL",
@@ -15732,7 +15781,7 @@
       "slicer": "BambuStudio",
       "path": "preset/Polymaker TPU95 Matte/BBL/A2L/BambuStudio/Polymaker TPU95 Matte @BBL A2L.json",
       "filename": "Polymaker TPU95 Matte @BBL A2L.json",
-      "updatedAt": "2026-10-13T17:17:31+08:00",
+      "updatedAt": "2026-12-10T15:00:20+08:00",
       "compatiblePrinters": [
         {
           "brand": "BBL",
@@ -15748,7 +15797,7 @@
       "slicer": "BambuStudio",
       "path": "preset/Polymaker TPU95 Matte/BBL/H2D/BambuStudio/Polymaker TPU95 Matte @BBL H2D.json",
       "filename": "Polymaker TPU95 Matte @BBL H2D.json",
-      "updatedAt": "2026-10-13T17:17:31+08:00",
+      "updatedAt": "2026-12-10T15:00:20+08:00",
       "compatiblePrinters": [
         {
           "brand": "BBL",
@@ -15760,11 +15809,27 @@
     {
       "material": "Polymaker TPU95 Matte",
       "brand": "BBL",
+      "model": "H3C",
+      "slicer": "BambuStudio",
+      "path": "preset/Polymaker TPU95 Matte/BBL/H3C/BambuStudio/Polymaker TPU95 Matte @BBL H3C.json",
+      "filename": "Polymaker TPU95 Matte @BBL H3C.json",
+      "updatedAt": "2026-12-10T15:00:20+08:00",
+      "compatiblePrinters": [
+        {
+          "brand": "BBL",
+          "model": "H3C",
+          "fullName": "Bambu Lab H3C 0.4 nozzle"
+        }
+      ]
+    },
+    {
+      "material": "Polymaker TPU95 Matte",
+      "brand": "BBL",
       "model": "P1S",
       "slicer": "BambuStudio",
       "path": "preset/Polymaker TPU95 Matte/BBL/P1S/BambuStudio/Polymaker TPU95 Matte @BBL P1S.json",
       "filename": "Polymaker TPU95 Matte @BBL P1S.json",
-      "updatedAt": "2026-10-13T17:17:31+08:00",
+      "updatedAt": "2026-12-10T15:00:20+08:00",
       "compatiblePrinters": [
         {
           "brand": "BBL",
@@ -15795,7 +15860,7 @@
       "slicer": "BambuStudio",
       "path": "preset/Polymaker TPU95 Matte/BBL/P2S/BambuStudio/Polymaker TPU95 Matte @BBL P2S.json",
       "filename": "Polymaker TPU95 Matte @BBL P2S.json",
-      "updatedAt": "2026-10-13T17:17:31+08:00",
+      "updatedAt": "2026-12-10T15:00:20+08:00",
       "compatiblePrinters": [
         {
           "brand": "BBL",
@@ -15811,7 +15876,7 @@
       "slicer": "BambuStudio",
       "path": "preset/Polymaker TPU95 Matte/BBL/X2D/BambuStudio/Polymaker TPU95 Matte @BBL X2D.json",
       "filename": "Polymaker TPU95 Matte @BBL X2D.json",
-      "updatedAt": "2026-10-13T17:17:31+08:00",
+      "updatedAt": "2026-12-10T15:00:20+08:00",
       "compatiblePrinters": [
         {
           "brand": "BBL",
@@ -15827,7 +15892,7 @@
       "slicer": "CrealityPrint",
       "path": "preset/Polymaker TPU95 Matte/Creality/I7/CrealityPrint/Polymaker TPU95 Matte @Creality I7.json",
       "filename": "Polymaker TPU95 Matte @Creality I7.json",
-      "updatedAt": "2026-10-13T17:17:31+08:00",
+      "updatedAt": "2026-12-10T15:00:20+08:00",
       "compatiblePrinters": [
         {
           "brand": "CreealityPrint",
@@ -15838,12 +15903,38 @@
     },
     {
       "material": "Polymaker TPU95 Matte",
+      "brand": "Creality",
+      "model": "K2Pro",
+      "slicer": "CrealityPrint",
+      "path": "preset/Polymaker TPU95 Matte/Creality/K2Pro/CrealityPrint/Polymaker TPU95 Matte @Creality K2Pro.json",
+      "filename": "Polymaker TPU95 Matte @Creality K2Pro.json",
+      "updatedAt": "2026-12-10T15:00:20+08:00",
+      "compatiblePrinters": [
+        {
+          "brand": "CreealityPrint",
+          "model": "K2Pro",
+          "fullName": "Creality K2 Pro 0.4 nozzle"
+        }
+      ]
+    },
+    {
+      "material": "Polymaker TPU95 Matte",
+      "brand": "Prusa",
+      "model": "Core One",
+      "slicer": "PrusaSlicer",
+      "path": "preset/Polymaker TPU95 Matte/Prusa/Core One/PrusaSlicer/Polymaker TPU95 Matte @Prusa Core One.ini",
+      "filename": "Polymaker TPU95 Matte @Prusa Core One.ini",
+      "updatedAt": "2026-12-10T15:00:20+08:00",
+      "compatiblePrinters": []
+    },
+    {
+      "material": "Polymaker TPU95 Matte",
       "brand": "Snapmaker",
       "model": "U1",
       "slicer": "OrcaSlicer",
       "path": "preset/Polymaker TPU95 Matte/Snapmaker/U1/OrcaSlicer/Polymaker TPU95 Matte @Snapmaker U1.json",
       "filename": "Polymaker TPU95 Matte @Snapmaker U1.json",
-      "updatedAt": "2026-10-13T17:17:31+08:00",
+      "updatedAt": "2026-12-10T15:00:20+08:00",
       "compatiblePrinters": [
         {
           "brand": "Snapmaker",
